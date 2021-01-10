@@ -1,7 +1,7 @@
 **Grid Field Formatter** provides a simple way to display multi-value fields for a node in a grid/table with a certain number of columns. Great for images, but works with most other fields too. A port of the Drupal project: [https://www.drupal.org/project/grid_field_formatter]
 
 Setup is easy: Just choose which field types should be able to display in grids.
-[grid field formatter (Backdrop CMS) ](https://www.drupal.org/files/project-images/201302252104GFF_back-end-config-v3.jpg)
+![grid field formatter (Backdrop CMS) ](https://www.drupal.org/files/project-images/201302252104GFF_back-end-config-v3.jpg)
 
 ## Exmples:
 
