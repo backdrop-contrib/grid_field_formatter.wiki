@@ -5,8 +5,7 @@ Setup is easy: Just choose which field types should be able to display in grids.
 ## Installation & Configuration:  
 - Install as usual. No dependencies needed.
 - After successful installation, browse to the "Grid Field Formatter" settings page (under Configuration > Content Authoring), and select the field types for which the Grid Field Formatter should be made available.
-
- -Then, browse to the "Manage Display" settings page, for an entity (Page content type, for example) with one of the field of the type that was enabled above. For example: the page content type: Home » Admin » Structure » types » manage » Page » Manage display
+- Then, browse to the "Manage Display" settings page, for an entity (Page content type, for example) with one of the field of the type that was enabled above. For example: the page content type: Home » Admin » Structure » types » manage » Page » Manage display
 
 In the field formatter settings form, enable Grid Field Formatter and provide the number of columns (don't forget to save the form).
 ![grid field formatter (Backdrop CMS) ](https://www.drupal.org/files/project-images/201302252104GFF_back-end-config-v3.jpg)
