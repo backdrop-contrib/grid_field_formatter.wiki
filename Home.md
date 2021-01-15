@@ -13,6 +13,7 @@ A simple setup or application of this module would be to build a simple image ga
 - Then, configure the display formatter of the image field in the Photo Album to display in a lightbox, with its multi-value thumbnails in a grid layout with 5 columns.
 
 Another example would be to display in a table layout with 4 columns, "Related Products" provided by a multi-value Product Reference or Entity Reference field. By enabling grid field formatter for these fields for the given view mode, the values (for example, products with an add to cart form) would display in a table/grid layout.
+
 ![Display of multi-value image and product reference fields](https://www.drupal.org/files/project-images/20130224GFF_front-end-result-v2.jpg)
 
 ## Installation and configuration:
